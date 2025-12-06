@@ -1,0 +1,25 @@
+@media (max-width: 768px) {
+    .tab-content {
+        width: 100%;
+    }
+    .rating2 {
+        flex-direction: row;
+        gap: 8px;
+    }
+    .prep-box {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1200px) {
+    .rating2 span {
+        font-size: 1rem;
+    }
+    .justify-content-between {
+        display: flex;
+        justify-content: space-between !important;
+        width: 100%;
+        flex-wrap: nowrap;
+        font-size: 1rem;
+    }
+}

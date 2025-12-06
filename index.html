@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/index.css" />
+    <link rel="stylesheet" href="./CSS/media.css" />
+
+    <link rel="icon" href="./Images/favicon.png" />
+</head>
+
+<body>
+    <header class="navbar navbar-expand-lg bg-body-tertiary bg-white shadow-sm border-bottom border-orange-100">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <div class="utensils rounded-circle fs-3 text-white me-2">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+                <div>
+                    <span class="d-block fw-semibold">What's For Dinner</span>
+                    <small class="text-muted">Your daily meal inspiration</small>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+            <div class="collapse navbar-collapse justify-content-lg-end justify-content-center" id="navbarMenu">
+                <ul class="navbar-nav d-flex align-items-start justify-content-start gap-4">
+                    <li class="nav-item">
+                        <button class="btn p-0 border-0 bg-transparent">
+                <i class="fa-solid fa-gear fs-5"></i>
+              </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn p-0 border-0 bg-transparent">
+                <i class="fa-solid fa-clock-rotate-left fs-5"></i>
+              </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn p-0 border-0 bg-transparent">
+                <i class="fa-solid fa-bookmark fs-5"></i>
+              </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn p-0 border-0 bg-transparent image-button">
+                <img
+                  src="./Images/avatar-3.jpg"
+                  alt="User Avatar"
+                  class="rounded-circle"
+                  style="width: 50px; height: 50px; object-fit: cover"
+                />
+              </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <section class="pt-5">
+        <div class="container d-flex justify-content-center">
+            <div class="row recipe-card">
+                <!-- LEFT IMAGE -->
+                <div class="col-md-5 position-relative p-0">
+                    <img id="recipeImage" src="./Images/image1.avif" class="img-fluid h-100 w-100" style="object-fit: cover" />
+
+                    <div class="rating mt-2">
+                        <i class="fa-solid fa-star text-warning"></i>
+                        <span id="ratingText">4.7 (312 reviews)</span>
+                    </div>
+
+                    <div class="rating2 d-flex justify-content-around mt-4 py-3">
+                        <div class="prep-box">
+                            <span><i class="fa-solid fa-clock d-block fs-4"></i>Prep Time</span
+                >
+                <div id="prepTime">15 min</div>
+              </div>
+              <div class="prep-box">
+                <i class="fa-solid text-danger fa-fire-burner d-block fs-4"></i>
+                <span>Cook Time</span>
+                            <div id="cookTime">25 min</div>
+                        </div>
+                        <div class="prep-box users-blue">
+                            <i class="fa-solid fa-users d-block fs-4"></i>
+                            <span>Servings</span>
+                            <div id="servings">4 people</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT CONTENT -->
+                <div class="col-md-7 p-4" id="colData">
+                    <div class="d-flex justify-content-start align-items-center gap-3 py-4">
+                        <span class="intermediate" id="difficulty">Intermediate</span>
+                        <span class="asian" id="category">Asian</span>
+                    </div>
+
+                    <div class="py-3 d-flex justify-content-between align-items-center gap-4">
+                        <div>
+                            <h2 id="recipeTitle" class="fw-bold mb-1">Thai Green Curry</h2>
+                            <p id="recipeDesc" class="text-muted mb-4">
+                                Vibrant and aromatic curry with vegetables and coconut milk
+                            </p>
+                        </div>
+
+                        <div class="d-flex justify-content-end align-items-center gap-1">
+                            <button type="button">
+                  <i class="fa-solid fa-bookmark fs-3 text-orang"></i>
+                </button>
+                            <button type="button">
+                  <i class="fa-solid fa-share-nodes fs-3 text-orang"></i>
+                </button>
+                        </div>
+                    </div>
+
+                    <!-- NAV TABS -->
+                    <ul class="nav nav-pills mb-3 justify-content-between flex-wrap" id="pills-tab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#pills-home" type="button">
+                  <div
+                    class="d-flex justify-content-center align-items-center gap-2"
+                  >
+                    <i class="fa-solid fa-list-ul fs-6"></i>
+                    <span>Recipe</span>
+                  </div>
+                </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button">
+                  <div
+                    class="d-flex justify-content-center align-items-center gap-2"
+                  >
+                    <i class="fa-solid fa-book fs-6"></i>
+                    <span>Instructions</span>
+                  </div>
+                </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button">
+                  <div
+                    class="d-flex justify-content-center align-items-center gap-2"
+                  >
+                    <i class="fa-solid fa-circle-chevron-down fs-6"></i>
+                    <span>Nutrition</span>
+                  </div>
+                </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-tips" type="button">
+                  <div
+                    class="d-flex justify-content-center align-items-center gap-2"
+                  >
+                    <i class="fa-solid fa-lightbulb fs-6"></i>
+                    <span>Chef's Tips</span>
+                  </div>
+                </button>
+                        </li>
+                    </ul>
+
+                    <!-- TAB CONTENT -->
+                    <div class="tab-content">
+                        <div class="tab-pane fade show active" id="pills-home">
+                            <ul id="recipeList" class="list-unstyled"></ul>
+                        </div>
+                        <div class="tab-pane fade" id="pills-profile">
+                            <ul id="instructionList" class="list-unstyled2"></ul>
+                        </div>
+                        <div class="tab-pane fade" id="pills-contact">
+                            <div id="nutritionBoxes" class="container"></div>
+                        </div>
+                        <div class="tab-pane fade" id="pills-tips">
+                            <div id="tipsList"></div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-danger mt-3" onclick="nextRecipe()">
+              Next Recipe
+            </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./Javascript/bootstrap.bundle.min.js"></script>
+    <script src="./Javascript/index.js"></script>
+</body>
+
+</html>

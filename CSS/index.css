@@ -1,0 +1,239 @@
+body {
+    background-color: #fff7ed;
+}
+
+button {
+    border: none;
+    background-color: transparent;
+}
+
+.image-button {
+    width: 10%;
+}
+
+:root {
+    --primary: #ff6900;
+    --desc: #6a7282;
+    --icons1: #4a5565;
+    --icons2: #f54a00;
+}
+
+.container-fluid {
+    width: 90%;
+}
+
+.utensils {
+    background-color: var(--primary);
+    padding: 3% 5%;
+    background: linear-gradient(280deg, var(--primary) 2%, #fb2c36);
+}
+
+.nav-item i {
+    color: var(--icons1);
+    transition: all 0.3s;
+    font-size: 1.5rem;
+}
+
+.nav-item i:hover {
+    color: var(--icons2);
+}
+
+
+/* =========================================== */
+
+.recipe-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.08);
+    margin: 25px auto;
+}
+
+.recipe {
+    width: 100%;
+    height: auto;
+}
+
+.rating {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #fff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.rating2 {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.rating2 span {
+    font-size: 1.3rem;
+}
+
+.prep-box {
+    background: #fff;
+    border-radius: 16px;
+    padding: 10px 14px;
+    font-size: 13px;
+    text-align: center;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+
+.prep-box span {
+    display: block;
+    font-weight: 600;
+    color: #555;
+}
+
+.collapse ul li i {
+    transition: all 0.3s;
+}
+
+.collapse ul li i:hover {
+    color: var(--icons2);
+}
+
+.nav-pills {
+    --bs-nav-pills-link-active-bg: transparent !important;
+    --bs-nav-pills-link-active-color: var(--icons2);
+    font-size: 1.15rem;
+}
+
+.nav {
+    --bs-nav-link-color: var(--icons1);
+    --bs-nav-link-hover-color: #363c44;
+}
+
+.nav-pills .nav-link.active {
+    border-bottom: 2px solid var(--icons2);
+    border-radius: 0;
+    font-weight: 500;
+}
+
+.nav-pills .nav-link.active i {
+    color: var(--icons2);
+}
+
+.nav-item i:hover {
+    color: rgb(74 85 101);
+}
+
+.tab-content {
+    margin: 25px auto;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.prep-box i {
+    color: var(--icons2);
+}
+
+.users-blue i {
+    color: #2b7fff;
+}
+
+.intermediate {
+    color: #008236;
+    background-color: #dcfce7;
+    padding: .3125rem;
+    border-radius: 12px;
+}
+
+.asian {
+    color: #1447e6;
+    background-color: #dbeafe;
+    padding: .3125rem;
+    border-radius: 12px;
+}
+
+.text-orang {
+    color: var(--icons2);
+    background-color: #ffedd4;
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+.list-unstyled {
+    font-size: 1rem;
+    color: var(--desc);
+    font-weight: 600;
+}
+
+.list-unstyled span {
+    color: white;
+    background-color: var(--primary);
+    padding: .3125rem;
+    border-radius: 50% 0;
+}
+
+.list-unstyled2 {
+    list-style: none;
+    font-size: 1rem;
+    padding: 0;
+    color: var(--desc);
+    font-weight: 600;
+}
+
+.list-unstyled2 span {
+    color: white;
+    background-color: var(--primary);
+    padding: .5rem .8rem;
+    border-radius: 5px;
+    font-size: 1.3rem;
+}
+
+.nutri-box {
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 18px 22px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.nutri-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+}
+
+.nutri-icon {
+    font-size: 28px;
+    margin-left: 12px;
+    color: var(--icons2);
+}
+
+.nutri-label {
+    font-size: 15px;
+    color: #666;
+}
+
+.nutri-value {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+}
+
+.border-contct {
+    border-left: 4px solid#ffb900;
+    background-color: #fffbeb;
+    color: var(--icons1);
+    font-weight: 400;
+}
+
+.border-contct i {
+    padding: 5px;
+    border-radius: 50%;
+    color: white;
+    background-color: var(--primary);
+}
